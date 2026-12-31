@@ -1,0 +1,36 @@
+# classes14.dex
+
+.class public final synthetic Ln/c;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic a:Lcom/android/settings/applications/disableapps/DontRecommendedDisableAppController;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/android/settings/applications/disableapps/DontRecommendedDisableAppController;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ln/c;->a:Lcom/android/settings/applications/disableapps/DontRecommendedDisableAppController;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .registers 1
+
+    iget-object p0, p0, Ln/c;->a:Lcom/android/settings/applications/disableapps/DontRecommendedDisableAppController;
+
+    invoke-static {p0}, Lcom/android/settings/applications/disableapps/DontRecommendedDisableAppController;->f(Lcom/android/settings/applications/disableapps/DontRecommendedDisableAppController;)V
+
+    return-void
+.end method

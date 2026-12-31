@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 结构与 model_unsupport_settings.xml 一致：RomUpdate 未下发时的默认表；item 由 SearchUnsupportedSettingsParser 解析。 -->
+<unsupported_settings>
+    <item name_cn="晕动舒缓显示" name_en="Motion cues"/>
+    <item name_cn="呼吸灯" name_en="Breathing light"/>
+    <item name_cn="画 ♡ 进行咚咚传情" name_en="Draw a ♡ to send a Love Knocks animation"/>
+    <item name_cn="散热风扇" name_en="Cooling fan"/>
+    <item name_cn="快捷键" name_en="Shortcut button"/>
+    <item name_cn="人声突显" name_en="Clear Voice"/>
+    <item name_cn="卫星" name_en="Satellite"/>
+    <item name_cn="旁路供电" name_en="Bypass charging"/>
+    <item name_cn="中转站" name_en="File Dock"/>
+    <item name_cn="氛围灯" name_en="Breathing Light"/>
+    <item name_cn="流光轮廓" name_en="Contour glow"/>
+    <item name_cn="常用信息与密码" name_en="Frequently used info &amp; passwords"/>
+    <item name_cn="内容传送门" name_en="Content Portal"/>
+    <item name_cn="降低白点值" name_en="Reduce white point"/>
+    <item name_cn="明眸低频闪" name_en="Ultra anti-flicker"/>
+    <item name_cn="质感视效" name_en="Textured visual effects"/>
+    <item name_cn="手写笔" name_en="Stylus"/>
+    <item name_cn="直播助手" name_en="Livestream Assistant"/>
+    <item name_cn="皮套模式" name_en="Lock with cover"/>
+    <item name_cn="触控板" name_en="Touchpad"/>
+    <item name_cn="兼容模式" name_en="Display size"/>
+    <item name_cn="平行视窗" name_en="Dual Windows"/>
+    <item name_cn="应用布局优化" name_en="App layout optimization"/>
+    <item name_cn="任务栏" name_en="Task bar"/>
+    <item name_cn="实体键盘" name_en="Physical keyboard"/>
+</unsupported_settings>
+

@@ -1,0 +1,12 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="134dp"
+    android:height="128dp"
+    android:viewportWidth="134"
+    android:viewportHeight="128">
+  <path
+      android:pathData="M61.42,39.85C67.64,39.85 72.69,44.9 72.69,51.13C72.69,57.35 67.64,62.4 61.42,62.4C55.19,62.4 50.14,57.35 50.14,51.13C50.14,44.9 55.19,39.85 61.42,39.85ZM61.42,41.83C56.28,41.83 52.12,45.99 52.12,51.13C52.12,56.26 56.28,60.42 61.42,60.42C66.55,60.42 70.71,56.26 70.71,51.13C70.71,45.99 66.55,41.83 61.42,41.83Z"
+      android:fillColor="#FF929292"
+      android:title="led_a"
+      />
+</vector>

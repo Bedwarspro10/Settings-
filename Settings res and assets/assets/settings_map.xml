@@ -1,0 +1,908 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    Settings功能页面ID映射表
+    层级结构说明：
+    - 使用两位16进制ID（00-FF）为每个功能项分配唯一标识
+    - 所有功能和入口统一使用item标签标识
+    - ID之间留了2个间隔，方便之后拓展
+    - 内部功能 10 - 7f
+    - 外部功能 80 - ff
+-->
+<settings_id_mapping version="1.4.7">
+    <!-- 自有功能 -->
+    <item id="10" name="设置首页" key="homepage"/>
+    <item id="13" name="设置搜索" key="search"/>
+    <item id="16" name="首页推荐" key="recommend"/>
+    <item id="19" name="飞行模式" key="airplane_mode"/>
+    <item id="1c" name="大屏专区/折叠屏专区" key="large_screen_feature"/>
+    <item id="1c00" name="兼容模式" key="key_compatible_mode"/>
+    <item id="1c03" name="平行视窗" key="key_parallel_window"/>
+    <item id="1c06" name="应用布局优化" key="key_auto_layout"/>
+    <item id="1c08" name="任务栏" key="dashboard_tile_pref_com.android.launcher.settings.LauncherTaskbarSettingActivity"/>
+    <item id="1c09" name="大小屏接力" key="large_and_small_screens_relay_key"/>
+    <item id="1c0900" name="直接继续使用" key="large_and_small_preference_continue_key"/>
+    <item id="1c0901" name="上划继续使用" key="large_and_small_preference_slide_up_key"/>
+    <item id="1c0902" name="息屏" key="large_and_small_preference_screen_off_key"/>
+    <item id="1c0c" name="大屏专区底部推荐" key="large_screen_feature_bottom_recommended_key"/>
+    <item id="1f" name="折叠屏专区" key="flip_screen_feature_top_pref"/>
+    <item id="1f00" name="折叠屏专区底部推荐" key="flip_screen_feature_bottom_recommended"/>
+    <item id="22" name="显示与亮度" key="display_and_brightness"/>
+    <item id="25" name="声音与振动" key="sound_and_vibrator"/>
+    <item id="28" name="觉醒光效" key="breathing_light_multi_led"/>
+    <item id="2b" name="密码与安全" key="screen_lock"/>
+    <item id="2e" name="隐私" key="top_level_privacy"/>
+    <item id="31" name="安全和隐私" key="top_level_safety_center"/>
+    <item id="34" name="位置信息" key="top_level_location"/>
+    <item id="3400" name="定位模式" key="location_mode"/>
+    <item id="340000" name="准确度高" key="high_accuracy"/>
+    <item id="340003" name="耗电量低" key="battery_saving"/>
+    <item id="340006" name="仅限设备" key="sensors_only"/>
+    <item id="3403" name="使用位置信息" key="location_toggle"/>
+    <item id="3406" name="单北斗系统定位" key="bds_only_toggle"/>
+    <item id="3409" name="后台定位提醒" key="location_reminder_switch"/>
+    <item id="340f" name="应用位置信息权限" key="app_level_permissions"/>
+    <item id="3412" name="WLAN 和蓝牙扫描" key="location_scanning"/>
+    <item id="341206" name="WLAN 扫描" key="wifi_always_scanning"/>
+    <item id="341209" name="蓝牙 扫描" key="bluetooth_always_scanning"/>
+    <item id="341250" name="Google 位置信息分享" key="com.google.android.gms.locationsharing.service.LocationSharingSettingInjectorService"/>
+    <item id="341251" name="Google 位置记录" key="com.google.android.location.reporting.service.LocationHistoryInjectorService"/>
+    <item id="341252" name="位置信息精确度" key="com.google.android.gms.location.settings.LocationAccuracyNonwearableInjectorService"/>
+    <item id="341253" name="可信地点" key="com.google.android.gms.significantplaces.settings.TrustedPlacesInjectorService"/>
+    <item id="341254" name="地震预警" key="com.google.android.location.service.EAlertSettingInjectorService"/>
+    <item id="37" name="应用" key="application_manager"/>
+    <item id="3a" name="辅助功能" key="special_function"/>
+    <item id="3d" name="系统与更新" key="system_settings"/>
+    <item id="40" name="关于本机" key="about_phone"/>
+    <item id="43" name="账户与用户" key="account_settings"/>
+    <item id="46" name="法律信息" key="legal_information"/>
+    <item id="49" name="实验室" key="laboratory_key"/>
+    <item id="4c" name="帮助与反馈" key="top_level_support"/>
+    <item id="2200" name="亮色模式" key="light_mode"/>
+    <item id="2201" name="暗色模式" key="dark_mode"/>
+    <item id="2202" name="自动切换(亮暗色模式)" key="dark_mode_auto_toggle"/>
+    <item id="2203" name="切换时间(亮暗色模式)" key="dark_mode_auto_switch_settings"/>
+    <item id="2204" name="亮暗色模式" key="dark_light_mode_preview"/>
+    <item id="220303" name="暗色模式从日落到日出" key="dark_mode_open_sunset_to_sunrise"/>
+    <item id="220306" name="暗色模式自定义时间" key="dark_mode_open_custom"/>
+    <item id="220309" name="暗色模式自定义时间设置" key="dark_mode_widget_time_settings"/>
+    <item id="2206" name="暗色模式设置" key="dark_mode_settings"/>
+    <item id="220600" name="暗色风格" key="dark_mode_style_selector"/>
+    <item id="220603" name="调暗壁纸" key="darkmode_wallpaper_darken"/>
+    <item id="220606" name="低亮度时降低对比度" key="darkmode_auto_contrast_switch"/>
+    <item id="220609" name="三方应用暗色" key="darkmode_third_app"/>
+    <item id="2209" name="亮度条" key="brightness"/>
+    <item id="220c" name="自动调节(亮度)" key="auto_brightness"/>
+    <item id="220f" name="增大亮度范围" key="increase_brightness_switch"/>
+    <item id="2212" name="最低自动亮度" key="screen_color_brightness"/>
+    <item id="2215" name="屏幕色彩模式" key="key_color_mode"/>
+    <item id="221500" name="自然/标准（色彩管理2.0）" key="color_mode_color_management2_natural"/>
+    <item id="221503" name="专业/自然（色彩管理2.0）" key="color_mode_color_management2_subject"/>
+    <item id="221506" name="鲜明（色彩管理2.0）" key="color_mode_color_management2_colorful"/>
+    <item id="221509" name="自定义色彩" key="color_space_management2"/>
+    <item id="22150c" name="专业模式" key="color_mode3_more_management_divider"/>
+    <item id="22150f" name="生动" key="color_mode_vivid"/>
+    <item id="221512" name="自然" key="color_mode_soft"/>
+    <item id="221515" name="影院（色彩管理3.0）" key="color_mode_cinema_3"/>
+    <item id="221518" name="鲜艳（色彩管理3.0）" key="color_mode_colorful_oplus_3"/>
+    <item id="22151b" name="色彩空间" key="color_space"/>
+    <item id="22151e" name="专业模式" key="professional_mode"/>
+    <item id="221521" name="鲜艳（Realme）" key="color_mode_colorful"/>
+    <item id="22153a" name="影院" key="color_mode_cinema"/>
+    <item id="22153d" name="鲜艳（OPPO）" key="color_mode_colorful_oplus"/>
+    <item id="221540" name="高级模式" key="color_mode3_more_divider"/>
+    <item id="221549" name="色温条" key="screen_color_temperature"/>
+    <item id="22154c" name="色温球" key="screen_color_temperature_ball"/>
+    <item id="22154d" name="色温球数值" key="screen_color_temperature_ball_value"/>
+    <item id="22154e" name="(暖色)色温球" key="screen_color_temperature_ball_warm"/>
+    <item id="22154f" name="(默认)色温球" key="screen_color_temperature_ball_default"/>
+    <item id="221550" name="(冷色)色温球" key="screen_color_temperature_ball_cold"/>
+    <item id="2218" name="护眼模式" key="night_display_activated"/>
+    <item id="221b" name="环境色自适应" key="intelligent_color_temperature_adjustment"/>
+    <item id="221e" name="视频画质增强" key="key_video_display_enhancement"/>
+    <item id="2221" name="字体" key="key_font_settings"/>
+    <item id="222100" name="OPPO Sans" key="key_font_oppo_sans"/>
+    <item id="222101" name="OPPO Serif" key="key_font_oppo_serif"/>
+    <item id="222102" name="Roboto" key="key_font_roboto"/>
+    <item id="222103" name="One Sans" key="key_font_one_sans"/>
+    <item id="222104" name="更多字体" key="key_font_more"/>
+    <item id="222108" name="字体大小" key="key_font_size"/>
+    <item id="222109" name="字体粗细" key="key_font_weight"/>
+    <item id="22210a" name="字体名称" key="key_font_name"/>
+    <item id="2224" name="显示大小" key="key_screen_zoom_settings"/>
+    <item id="222400" name="较小" key="screen_zoom_smaller"/>
+    <item id="222403" name="标准" key="screen_zoom_default"/>
+    <item id="222406" name="较大" key="screen_zoom_larger"/>
+    <item id="2227" name="画质超清增强" key="iris5_video_super_resolution"/>
+    <item id="222700" name="画质超清增强" key="iris5_video_super_resolution_switch"/>
+    <item id="222701" name="支持的应用" key="osie_iris5_support_applications_video"/>
+    <item id="222a" name="视频色彩增强" key="osie_iris5_video_display_enhancement"/>
+    <item id="222a00" name="视频色彩增强" key="osie_iris5_video_display_enhancement_switch"/>
+    <item id="222a01" name="支持的应用" key="osie_iris5_support_applications_display"/>
+    <item id="222d" name="视频动态插帧" key="iris5_motion_fluency_optimization_switch"/>
+    <item id="2230" name="视频色彩增强(旧)" key="key_osie"/>
+    <item id="2233" name="HDR视频高亮模式" key="key_hdr_video_highlight_mode"/>
+    <item id="2236" name="自动旋转" key="auto_rotate"/>
+    <item id="2239" name="自动旋转(特殊外销)" key="auto_rotate_exp"/>
+    <item id="223a" name="智能旋转" key="auto_intelligent_rotate"/>
+    <item id="223c" name="外屏自动旋转" key="external_auto_rotate"/>
+    <item id="223f" name="自动息屏" key="screen_timeout"/>
+    <item id="2242" name="注视时不息屏" key="key_keep_on_looking"/>
+    <item id="2245" name="按键背光" key="press_key_backlight"/>
+    <item id="2248" name="屏幕分辨率" key="screen_resolution"/>
+    <item id="224800" name="智能切换（屏幕分辨率）" key="screen_resolution_auto"/>
+    <item id="224803" name="高清画质" key="screen_resolution_qhd"/>
+    <item id="224806" name="超清画质" key="screen_resolution_fhd"/>
+    <item id="22480c" name="自适应细节增强" key="sharpness_switch_preference"/>
+    <item id="224b" name="屏幕刷新率" key="screen_refresh_rate"/>
+    <item id="224b00" name="智能切换（屏幕刷新率）" key="refresh_rate_auto"/>
+    <item id="224b01" name="标准刷新率" key="refresh_rate_simple"/>
+    <item id="224b02" name="高刷新率" key="refresh_rate_high"/>
+    <item id="224b03" name="自定义应用刷新率" key="screen_refresh_high"/>
+    <item id="224e" name="应用全屏显示" key="key_display_compat"/>
+    <item id="224e00" name="摄像头顶部区域" key="custom_cutout_mode"/>
+    <item id="224e01" name="全屏显示" key="custom_full_screen"/>
+    <item id="2251" name="应用横屏显示" key="key_app_landscape_mode"/>
+    <item id="2254" name="低亮无频闪护眼" key="key_dc_backlight_mode"/>
+    <item id="2500" name="响铃" key="key_ringer_mode_ring"/>
+    <item id="2501" name="振动" key="key_ringer_mode_vibrate"/>
+    <item id="2502" name="静音" key="key_ringer_mode_silent"/>
+    <item id="2503" name="响铃时振动" key="vibrate_when_ringing"/>
+    <item id="2505" name="声音模式" key="key_ringer_mode"/>
+    <item id="2506" name="静音时振动" key="vibrate_when_silent"/>
+    <item id="2509" name="振动强度" key="vibration_intensity"/>
+    <item id="250a" name="振动强度(来电与闹钟)" key="vibration_intensity_call_clock"/>
+    <item id="250b" name="振动强度(信息与通知)" key="vibration_intensity_mms_notification"/>
+    <item id="250c" name="静音时关闭媒体音" key="key_media_volume_to_zero"/>
+    <item id="250f" name="免打扰" key="holiday_mode"/>
+    <item id="2512" name="声音模式" key="volume_mode"/>
+    <item id="2515" name="应用音量单独调节" key="multi_app_volume"/>
+    <item id="2518" name="媒体音量" key="media_volume"/>
+    <item id="251b" name="铃声音量" key="ring_volume"/>
+    <item id="251e" name="通知音量" key="notification_volume"/>
+    <item id="2521" name="闹钟音量" key="alarm_volume"/>
+    <item id="2524" name="小布音量" key="breeno_volume"/>
+    <item id="2527" name="音量键默认调节" key="default_volume_type"/>
+    <item id="252a" name="应用音量单独调节开关" key="app_volume_single_adjust"/>
+    <item id="252d" name="电话铃声" key="key_phone_ringtone"/>
+    <item id="252d01" name="跟随卡 1 设置" key="key_follow_sim_one1"/>
+    <item id="252d03" name="振动" key="key_vibrate1"/>
+    <item id="252d04" name="默认铃声" key="key_ringtone_default_category1"/>
+    <item id="252d05" name="系统铃声" key="key_system_ringtone_category1"/>
+    <item id="252d06" name="经典铃声" key="key_classic_ringtone1"/>
+    <item id="252d07" name="自然铃声" key="key_aquatic_ringtone1"/>
+    <item id="252d08" name="Spotify 铃声" key="key_spotify_ringtones1"/>
+    <item id="252d09" name="天气铃声" key="key_weather_ringtone1"/>
+    <item id="252d0a" name="动态铃声" key="key_dynamic_notification_ringtone1"/>
+    <item id="252d0b" name="自定义铃声" key="key_custom_ringtone_category1"/>
+    <item id="252d0c" name="本地铃声" key="key_local_ringtones1"/>
+    <item id="252d0d" name="在线铃声" key="key_online_ringtones1"/>
+    <item id="252d0e" name="视频铃声" key="key_online_video_ringtones1"/>
+    <item id="252d0f" name="视频铃声" key="key_local_video_ringtones1"/>
+    <item id="252d10" name="视频铃声" key="key_call_video_ringtones1"/>
+    <item id="2530" name="信息铃声" key="key_mms_notification_ringtone"/>
+    <item id="253001" name="跟随卡 1 设置" key="key_follow_sim_one"/>
+    <item id="253003" name="振动" key="key_vibrate"/>
+    <item id="253004" name="默认铃声" key="key_ringtone_default_category"/>
+    <item id="253005" name="系统铃声" key="key_system_ringtone_category"/>
+    <item id="253006" name="经典铃声" key="key_classic_ringtone"/>
+    <item id="253007" name="自然铃声" key="key_aquatic_ringtone"/>
+    <item id="253008" name="Spotify 铃声" key="key_spotify_ringtones"/>
+    <item id="253009" name="天气铃声" key="key_weather_ringtone"/>
+    <item id="25300a" name="动态铃声" key="key_dynamic_notification_ringtone"/>
+    <item id="25300b" name="自定义铃声" key="key_custom_ringtone_category"/>
+    <item id="25300c" name="本地铃声" key="key_local_ringtones"/>
+    <item id="25300d" name="在线铃声" key="key_online_ringtones"/>
+    <item id="25300e" name="视频铃声" key="key_online_video_ringtones"/>
+    <item id="25300f" name="视频铃声" key="key_local_video_ringtones"/>
+    <item id="253010" name="视频铃声" key="key_call_video_ringtones"/>
+    <item id="2533" name="通知铃声" key="notification_ringtone"/>
+    <item id="253301" name="跟随卡 1 设置" key="key_follow_sim_one2"/>
+    <item id="253303" name="振动" key="key_vibrate2"/>
+    <item id="253304" name="默认铃声" key="key_ringtone_default_category2"/>
+    <item id="253305" name="系统铃声" key="key_system_ringtone_category2"/>
+    <item id="253306" name="经典铃声" key="key_classic_ringtone2"/>
+    <item id="253307" name="自然铃声" key="key_aquatic_ringtone2"/>
+    <item id="253308" name="Spotify 铃声" key="key_spotify_ringtones2"/>
+    <item id="253309" name="天气铃声" key="key_weather_ringtone2"/>
+    <item id="25330a" name="动态铃声" key="key_dynamic_notification_ringtone2"/>
+    <item id="25330b" name="自定义铃声" key="key_custom_ringtone_category2"/>
+    <item id="25330c" name="本地铃声" key="key_local_ringtones2"/>
+    <item id="25330d" name="在线铃声" key="key_online_ringtones2"/>
+    <item id="25330e" name="视频铃声" key="key_online_video_ringtones2"/>
+    <item id="25330f" name="视频铃声" key="key_local_video_ringtones2"/>
+    <item id="253310" name="视频铃声" key="key_call_video_ringtones2"/>
+    <item id="2536" name="提示音" key="key_prompt_tone_settings"/>
+    <item id="253600" name="拨号按键音" key="dtmf_tone"/>
+    <item id="253601" name="锁屏提示音" key="screen_locking_sounds"/>
+    <item id="253602" name="截屏提示音" key="screen_capture_sound"/>
+    <item id="253603" name="全局删除音" key="global_delete_sound"/>
+    <item id="253604" name="指纹动画音" key="front_finger_sound"/>
+    <item id="253605" name="触摸提示音" key="touch_sounds"/>
+    <item id="2539" name="工作使用个人声音" key="work_use_personal_sounds"/>
+    <item id="253c" name="工作铃声SIM1" key="work_ringtone_sim1"/>
+    <item id="253f" name="工作铃声SIM2" key="work_ringtone_sim2"/>
+    <item id="2542" name="工作通知铃声" key="work_notification_ringtone"/>
+    <item id="2545" name="工作闹钟铃声" key="work_alarm_ringtone"/>
+    <item id="2548" name="Dirac音效" key="key_dirac"/>
+    <item id="254b" name="音效设置" key="key_sound_effects"/>
+    <item id="254b00" name="音效（音效设置）" key="sound_effects_select_preference"/>
+    <item id="254b01" name="扬声器音效增强" key="switch_volume_boost_pre"/>
+    <item id="254b02" name="音效场景选择" key="sound_effect_mode"/>
+    <item id="254b03" name="杜比全景声" key="system_dolby"/>
+    <item id="254e" name="全息音频（入口）" key="key_holo_audio"/>
+    <item id="254e00" name="全息音频（开关）" key="holo_audio_switch_preference"/>
+    <item id="254e01" name="智能模式（全息音频）" key="holo_audio_smart_mode_radio_preference"/>
+    <item id="254e02" name="自定义模式（全息音频）" key="holo_audio_custom_mode_radio_preference"/>
+    <item id="254e03" name="全息音频模式" key="holo_audio_mode"/>
+    <item id="254e04" name="全息音频播放设备" key="holo_audio_device_type"/>
+    <item id="2551" name="触感设置" key="sound_feedback_category_eight"/>
+    <item id="255100" name="O-Haptics 拟真触感" key="haptics_preview_key"/>
+    <item id="2552" name="声音定向播放" key="directional_transmit"/>
+    <item id="255400" name="系统触感" key="vibrate_on_touch"/>
+    <item id="255403" name="输入法按键触感" key="input_method_key_vibration"/>
+    <item id="255406" name="触感强度" key="touch_vibration_intensity"/>
+    <item id="255409" name="触感风格" key="key_haptics_style"/>
+    <item id="2557" name="更多设置（声音与振动）" key="key_more_sound_settings"/>
+    <item id="255a" name="相机应用录音设备" key="sound_settings_default_sound_device"/>
+    <item id="255d" name="连接耳机时铃声不外放" key="incoming_ringtone_mute"/>
+    <item id="2560" name="耳机返听" key="ktv_loopback_support"/>
+    <item id="2563" name="耳机返听" key="ktv_loopback"/>
+    <item id="2566" name="超级音量模式" key="super_volume_mode"/>
+    <item id="3700" name="应用管理" key="app_list"/>
+    <item id="3703" name="应用升级" key="apps_updater"/>
+    <item id="3706" name="快应用管理" key="quick_app_manager"/>
+    <item id="3709" name="应用分身" key="multi_app_settings"/>
+    <item id="370c" name="运行中应用" key="processes_new_settings"/>
+    <item id="370f" name="默认应用" key="default_apps_manager"/>
+    <item id="3712" name="已停用应用" key="disabled_apps_manager"/>
+    <item id="3715" name="应用使用时长" key="app_usage_time"/>
+    <item id="3718" name="找回系统应用" key="system_unloadable_app_retrieve"/>
+    <item id="371b" name="自启动管理" key="auto_launch_manager"/>
+    <item id="371e" name="关联启动管理" key="association_launch_manager"/>
+    <item id="3721" name="特殊权限访问" key="oplus_special_access"/>
+    <item id="3a00" name="无障碍" key="accessibility_settings"/>
+    <item id="3a0001" name="按电源键结束通话" key="toggle_power_button_ends_call_preference"/>
+    <item id="3a0002" name="无障碍菜单" key="com.android.systemui.accessibility.accessibilitymenu/com.android.systemui.accessibility.accessibilitymenu.AccessibilityMenuService"/>
+    <item id="3a0003" name="无障碍按钮" key="accessibility_button_preference"/>
+    <item id="3a0004" name="锁屏快捷启用" key="accessibility_lock_screen_key"/>
+    <item id="3a0005" name="已下载的应用" key="accessibility_download_preference"/>
+    <item id="3a0030" name="TalkBack" key="com.google.android.marvin.talkback/com.google.android.marvin.talkback.TalkBackService"/>
+    <item id="3a0031" name="随选朗读" key="com.google.android.marvin.talkback/com.google.android.accessibility.selecttospeak.SelectToSpeakService"/>
+    <item id="3a0032" name="图片描述" key="view_talk_preference"/>
+    <item id="3a0033" name="文字转语音" key="tts_settings_preference"/>
+    <item id="3a0034" name="内容放大" key="magnification_preference_screen"/>
+    <item id="3a0035" name="色彩校正" key="daltonizer_preference"/>
+    <item id="3a0036" name="颜色反转" key="toggle_inversion_preference"/>
+    <item id="3a0037" name="高对比度文字" key="toggle_high_text_contrast_preference"/>
+    <item id="3a0038" name="降低白点值" key="reduce_white_point"/>
+    <item id="3a0039" name="关闭动态效果" key="toggle_disable_animations"/>
+    <item id="3a0060" name="语音识别文字" key="com.coloros.accessibilityassistant/com.coloros.accessibilityassistant.ColorAccessibilityService"/>
+    <item id="3a0061" name="字幕偏好设置" key="captioning_preference_screen"/>
+    <item id="3a0062" name="助听装置" key="hearing_aid_preference"/>
+    <item id="3a0063" name="单声道音频" key="toggle_master_mono"/>
+    <item id="3a0064" name="实时字幕" key="live_caption"/>
+    <item id="3a0090" name="触摸和按住延迟" key="select_long_press_timeout_preference"/>
+    <item id="3a0091" name="等待操作时长" key="accessibility_control_timeout_preference_fragment"/>
+    <item id="3a0092" name="忽略重复点击" key="accessibility_ignore_repeat_click"/>
+    <item id="3a009200" name="忽略重复点击" key="accessibility_ignore_repeat_click_button"/>
+    <item id="3a0093" name="开关控制" key="com.google.android.accessibility.switchaccess/com.android.switchaccess.SwitchAccessService"/>
+    <item id="3a0094" name="指针停止移动后点击" key="autoclick_preference"/>
+    <item id="3a0095" name="放大方式" key="screen_magnification_mode"/>
+    <item id="3a0096" name="色彩校正类型" key="key_color_daltonizer_type"/>
+    <item id="3a0098" name="字幕语言" key="key_caption_language_state"/>
+    <item id="3a0099" name="字幕大小" key="key_caption_size_state"/>
+    <item id="3a009a" name="字幕样式" key="key_caption_style_state"/>
+    <item id="3a009b" name="主音量平衡" key="key_master_balance"/>
+    <item id="3a01" name="关怀模式" key="care_mode_preference"/>
+    <item id="3a0101" name="关怀模式总开关" key="care_mode_master_switch"/>
+    <item id="3a0102" name="关怀模式显示大小" key="care_mode_display_size"/>
+    <item id="3a0103" name="关怀模式设置页" key="care_mode_settings"/>
+    <item id="3a0104" name="关怀模式铃声音量" key="care_mode_ring_volume"/>
+    <item id="3a0105" name="关怀模式通知音量" key="care_mode_notification_volume"/>
+    <item id="3a0106" name="关怀模式声音与触感增强" key="care_mode_sound_vibration_enhancement"/>
+    <item id="3a0107" name="关怀模式支持的应用" key="care_mode_supported_apps"/>
+    <item id="3a0108" name="关怀模式欢迎页同意" key="care_mode_welcome_agree"/>
+    <item id="3a010d" name="关怀模式更多常用功能" key="care_mode_more_common_features"/>
+    <item id="3a010f" name="关怀模式普通布局" key="care_mode_normal_layout"/>
+    <item id="3a0110" name="关怀模式简易布局" key="care_mode_simple_layout"/>
+    <item id="3a0109" name="智能读屏" key="viewtalk_smart_screen_enabled"/>
+    <item id="3a010a" name="图片描述" key="viewtalk_image_description_enabled"/>
+    <item id="3a010b" name="图片文本识别" key="viewtalk_image_ocr_enabled"/>
+    <item id="3a010c" name="用户体验改进计划" key="oplus_viewtalk_user_experience"/>
+    <item id="3a009201" name="忽略重复点击时长" key="accessibility_ignore_repeat_click_delay"/>
+    <item id="3a009d" name="大指针" key="key_larger_pointer_state"/>
+    <item id="3a009e" name="自动点击延迟" key="key_auto_click_delay"/>
+    <item id="3a009f" name="无障碍按钮位置" key="key_accessibility_button_location_state"/>
+    <item id="3a00a0" name="无障碍按钮大小" key="key_accessibility_button_size_state"/>
+    <item id="3a00a1" name="无障碍按钮淡入淡出" key="key_accessibility_button_fade_state"/>
+    <item id="3a00a2" name="无障碍按钮透明度" key="key_accessibility_button_opacity_state"/>
+    <item id="3a00a3" name="TalkBack浮动提示" key="key_talkback_float_hint_state"/>
+    <item id="3a00a4" name="已启用服务" key="key_enable_services"/>
+    <item id="3a00a5" name="TalkBack快捷方式" key="key_talkback_shortcut_state"/>
+    <item id="3a00a6" name="无障碍菜单快捷方式" key="key_accessibility_menu_shortcut_state"/>
+    <item id="3a00a7" name="随选朗读快捷方式" key="key_select_to_speak_shortcut_state"/>
+    <item id="3a00a8" name="开关控制快捷方式" key="key_switch_access_shortcut_state"/>
+    <item id="3a00a9" name="实时字幕快捷方式" key="key_voice_caption_shortcut_state"/>
+    <item id="3a00aa" name="色彩校正快捷方式" key="key_daltonizer_shortcut_state"/>
+    <item id="3a00ab" name="颜色反转快捷方式" key="key_inversion_shortcut_state"/>
+    <item id="3a00ac" name="快捷服务按钮" key="key_shortcut_services_button"/>
+    <item id="3a00ad" name="快捷服务音量键" key="key_shortcut_services_volume_keys"/>
+    <item id="3a03" name="手套模式" key="oplus_glove_mode"/>
+    <item id="3a06" name="口袋防误触模式" key="smart_touch_bag"/>
+    <item id="3a09" name="晕动舒缓显示" key="motion_sickness_relief"/>
+    <item id="3a0900" name="晕动舒缓显示开关" key="motion_sickness_relief_switch"/>
+    <item id="3a0901" name="仅车辆运动时显示" key="motion_sickness_relief_car_moves"/>
+    <item id="3a0902" name="常驻显示" key="motion_sickness_relief_permanent"/>
+    <item id="3a0c" name="横屏AI助手" key="land_scape_ai_assistant"/>
+    <item id="3a0f" name="闪回键" key="flash_back_button"/>
+    <item id="3a12" name="应用分屏" key="resizeable_screen"/>
+    <item id="3a1200" name="三指上滑启动分屏" key="setting_three_finger_split_screen_switch_key"/>
+    <item id="3a1201" name="双指下滑分屏" key="double_finger_down_split_screen"/>
+    <item id="3a1202" name="分屏推荐" key="setting_recommender_split_screen_switch_key"/>
+    <item id="3a15" name="皮套模式" key="leather_case_mode"/>
+    <item id="3a18" name="智能侧边栏" key="land_scape_assistant"/>
+    <item id="3a1b" name="内容传送门" key="key_content_portal"/>
+    <item id="3a1e" name="单手模式" key="one_handed"/>
+    <item id="3a1e00" name="单手模式开关" key="gesture_one_handed_mode_enabled"/>
+    <item id="3a21" name="截屏" key="key_screen_capture"/>
+    <item id="3a1f" name="录屏" key="key_screen_recording"/>
+    <item id="3a22" name="手势体感" key="gesture_control_settings"/>
+    <item id="3a24" name="视图拖拽" key="oplus_view_drag"/>
+    <item id="3a27" name="悬浮球" key="floating_assistant"/>
+    <item id="3a2a" name="水下相机" key="underwater_camera"/>
+    <item id="3a2d" name="儿童空间" key="key_children_space"/>
+    <item id="3a30" name="简易模式" key="simple_mode_key"/>
+    <item id="3a33" name="关机设置" key="shut_down_settings"/>
+    <item id="3a3300" name="长按电源键" key="long_press_power"/>
+    <item id="3a3301" name="同时按住电源键和音量键" key="press_power_and_voice_btn"/>
+    <item id="3a36" name="超频模式" key="key_hyper_mode"/>
+    <item id="3a39" name="定时开关机" key="timepower_settings"/>
+    <item id="3a3900" name="定时开机" key="power_on_switch"/>
+    <item id="3a3903" name="定时关机" key="power_off_switch"/>
+    <item id="3a3c" name="电源键" key="power_button"/>
+    <item id="3a3c00" name="双击电源键" key="double_tap_power_button"/>
+    <item id="3a3c01" name="长按电源键" key="long_press_power_button"/>
+    <item id="3a3f" name="Google助手" key="google_asssist"/>
+    <item id="3a42" name="红包助手" key="envelope_assistant"/>
+    <item id="3a45" name="视频通话人像居中" key="portraitCenter_settings"/>
+    <item id="3a48" name="视频通话美颜" key="video_beauty_settings"/>
+    <item id="3a4800" name="美颜效果" key="key_video_call_beauty_effect_v2"/>
+    <item id="3a4b" name="相机3D效果" key="camera_effect_settings"/>
+    <item id="3a4e" name="AI搜索" key="key_ai_search_pref_key"/>
+    <item id="3a51" name="自动填充服务" key="autofill_apps_entry"/>
+    <item id="3a5100" name="首选服务" key="special_auto_fill_service"/>
+    <item id="3a54" name="保护壳补光" key="protective_shell_fill_light"/>
+    <item id="3a57" name="无感认证" key="key_non_sensing_certification"/>
+    <item id="3a5a" name="触控优化" key="touch_optimization"/>
+    <item id="3a5d" name="触控模式" key="key_smart_touch_special"/>
+    <item id="3a60" name="运行中应用" key="processes_settings"/>
+    <item id="3a63" name="游戏内存" key="key_game_specific_memory"/>
+    <item id="3a66" name="游戏加速" key="key_game_speedup"/>
+    <item id="3a69" name="推荐设置" key="recommend_settings"/>
+    <item id="3a6c" name="OTG连接" key="otg_connection"/>
+    <item id="3a6f" name="OTG连接已开启" key="otg_connection_opened"/>
+    <item id="3a72" name="智能按键" key="key_smart_key"/>
+    <item id="3a75" name="红包助手" key="key_assistant_red_envelope"/>
+    <item id="3d00" name="软件更新" key="pref_software_update"/>
+    <item id="3d03" name="系统导航方式" key="navigation_mode"/>
+    <item id="3d0300" name="虚拟按钮" key="navigation_mode_button"/>
+    <item id="3d0301" name="全面屏手势" key="navigation_mode_gesture"/>
+    <item id="3d0302" name="隐藏手势指示条" key="gesture_side_hide_guide_bar_key"/>
+    <item id="3d0303" name="长按手势指示条唤醒小布" key="gesture_side_wake_cui"/>
+    <item id="3d0306" name="返回时振动" key="gesture_side_enable_back_vibrate"/>
+    <item id="3d0309" name="手势防误触" key="gesture_side_mistouch_prevention_key"/>
+    <item id="3d030c" name="学习手势" key="gesture_side_guide"/>
+    <item id="3d030f" name="虚拟按键位置" key="navigation_buttons_position"/>
+    <item id="3d0312" name="按键布局左" key="virtual_key_combination_recent_left_key"/>
+    <item id="3d0315" name="按键布局右" key="virtual_key_combination_recent_right_key"/>
+    <item id="3d0318" name="长按主屏幕键唤醒小布" key="virtual_key_combination_long_press_home_switch"/>
+    <item id="3d031b" name="主屏幕键唤醒 Google 数字助理" key="long_press_home_wake_assistant_key"/>
+    <item id="3d031e" name="圈定即搜" key="circle_to_search_wake_key"/>
+    <item id="3d0321" name="Google 数字助理" key="circle_to_search_wake_assistance_key"/>
+    <item id="3d0324" name="数字助理" key="circle_to_search_wake_yandex_key"/>
+    <item id="3d0327" name="返回手势灵敏度" key="gesture_adjust_intervel_pref_key"/>
+    <item id="3d032a" name="圈定即搜" key="circle_to_search_gesture_wake_key"/>
+    <item id="3d032d" name="Google 数字助理" key="circle_to_search_gesture_wake_assistance_key"/>
+    <item id="3d0330" name="数字助理" key="circle_to_search_gesture_wake_yandex_key"/>
+    <item id="3d0333" name="侧滑跟手动画 (体验版)" key="gesture_side_predict_back_switch_key"/>
+    <item id="3d0336" name="左侧边缘" key="gesture_adjust_intervel_pref_key_left"/>
+    <item id="3d0337" name="右侧边缘" key="gesture_adjust_intervel_pref_key_right"/>
+    <item id="3d06" name="语言/语言与区域" key="system_language"/>
+    <item id="3d0600" name="当前选择的语言" key="current_language"/>
+    <item id="3d0603" name="管理语言" key="key_manage_languages"/>
+    <item id="3d0604" name="区域" key="phone_region"/>
+    <item id="3d0605" name="字符编码" key="phone_encode"/>
+    <item id="3d0606" name="支持傣文显示" key="tai_lue_support"/>
+    <item id="3d09" name="应用语言" key="apps_language"/>
+    <item id="3d0c" name="输入法" key="language_settings"/>
+    <item id="3d0c03" name="地区偏好设置" key="regional_preferences"/>
+    <item id="3d0c06" name="当前输入法" key="current_input_method"/>
+    <item id="3d0c09" name="管理输入法" key="input_method_manager"/>
+    <item id="3d0c0c" name="键盘位置" key="keyboard_position"/>
+    <item id="3d0c0c00" name="快捷切换输入法" key="keyboard_quick_switch"/>
+    <item id="3d0c0f" name="输入密码时启用安全键盘" key="security_window"/>
+    <item id="3d0c12" name="键盘防误触" key="keyboard_prevent_touch"/>
+    <item id="3d0c15" name="横屏时使用分离键盘" key="key_use_separate_keyboard"/>
+    <item id="3d0c18" name="重定向振动" key="vibrate_input_devices"/>
+    <item id="3d0c1b" name="个人字典" key="key_user_dictionary_settings"/>
+    <item id="3d0c1e" name="自动填充服务" key="auto_fill_service"/>
+    <item id="3d0c21" name="Google自动填充" key="auto_fill_app"/>
+    <item id="3d0c24" name="鼠标指针灵敏度" key="pointer_speed_seekbar"/>
+    <item id="3d0c27" name="语音输入" key="voice_input_settings"/>
+    <item id="3d0c2a" name="设备端识别" key="on_device_recognition_settings"/>
+    <item id="3d0c2d" name="文本转语音" key="tts_settings_summary"/>
+    <item id="3d0f" name="物理键盘" key="hard_keyboard"/>
+    <item id="3d12" name="触控板" key="trackpad_settings"/>
+    <item id="3d15" name="日期和时间" key="date_time_settings"/>
+    <item id="3d1500" name="时间显示方式" key="24 hour"/>
+    <item id="3d1503" name="自动设置时间" key="auto_time"/>
+    <item id="3d1506" name="日期" key="dateset"/>
+    <item id="3d1509" name="时间" key="timeset"/>
+    <item id="3d150c" name="自动设置时区" key="auto_zone"/>
+    <item id="3d150f" name="时区" key="timezone"/>
+    <item id="3d1512" name="双时钟" key="key_dual_clock_switch"/>
+    <item id="3d1515" name="时钟一" key="key_clock_one"/>
+    <item id="3d1518" name="时钟二" key="key_clock_two"/>
+    <item id="3d151b" name="在以下位置显示双时钟" key="key_show_location"/>
+    <item id="3d18" name="备份与迁移" key="backup_restore"/>
+    <item id="3d1800" name="自动还原" key="backup_auto_restore"/>
+    <item id="3d1b" name="备份与重置" key="privacy_settings_exp"/>
+    <item id="3d1b00" name="备份与迁移" key="local_backup"/>
+    <item id="3d1b03" name="Google备份" key="google_backup_settings"/>
+    <item id="3d1b06" name="备份我的数据" key="backup_data"/>
+    <item id="3d1b09" name="备份账号" key="configure_account"/>
+    <item id="3d1b0c" name="自动还原" key="auto_restore"/>
+    <item id="3d1b0f" name="备份服务未启用" key="backup_inactive"/>
+    <item id="3d1b12" name="重置手机" key="master_clear"/>
+    <item id="3d1e" name="重置手机" key="privacy_settings"/>
+    <item id="3d1e00" name="清除 Osaifu-keitai 数据" key="clear_felica_data"/>
+    <item id="3d1e03" name="还原所有设置项" key="clear_all_settings"/>
+    <item id="3d1e06" name="清除手机联系人与通话记录" key="clear_contacts_data"/>
+    <item id="3d1e09" name="清除手机短信与彩信" key="clear_message_data"/>
+    <item id="3d1e0c" name="彻底清除全部数据" key="clear_all_data"/>
+    <item id="3d1e0f" name="还原无线设置" key="key_reset_wireless_settings"/>
+    <item id="3d21" name="维护空间" key="maintenance_space"/>
+    <item id="3d2100" name="进入维护空间" key="maintenance_space_enter"/>
+    <item id="3d24" name="开发者选项" key="development_settings"/>
+    <item id="3d2400" name="开发者选项" key="enable_development"/>
+    <item id="3d2403" name="内存" key="memory"/>
+    <item id="3d2406" name="错误报告" key="bugreport"/>
+    <item id="3d2409" name="错误报告处理程序" key="bug_report_handler"/>
+    <item id="3d240c" name="捕获系统堆转储数据" key="system_server_heap_dump"/>
+    <item id="3d240f" name="桌面备份密码" key="local_backup_password"/>
+    <item id="3d2412" name="不使用锁屏" key="oplus_keyguard"/>
+    <item id="3d2415" name="充电时屏幕不休眠" key="keep_screen_on"/>
+    <item id="3d2418" name="HDCP 检查" key="hdcp_checking"/>
+    <item id="3d241b" name="启用蓝牙 HCI 信息收集日志" key="bt_hci_snoop_log"/>
+    <item id="3d241e" name="OEM 解锁" key="oem_unlock_enable"/>
+    <item id="3d2421" name="正在运行的服务" key="running_apps"/>
+    <item id="3d2424" name="图片颜色模式" key="picture_color_mode"/>
+    <item id="3d2427" name="WebView 实现" key="select_webview_provider"/>
+    <item id="3d242a" name="冷色温" key="color_temperature"/>
+    <item id="3d242d" name="禁用 OTA 自动更新" key="ota_disable_automatic_update"/>
+    <item id="3d2430" name="快速设置开发者功能块" key="quick_settings_tiles"/>
+    <item id="3d2433" name="启用 ADB" key="enable_adb"/>
+    <item id="3d2436" name="清除 ADB 密钥" key="clear_adb_keys"/>
+    <item id="3d2439" name="启用无线 ADB" key="toggle_adb_wireless"/>
+    <item id="3d243c" name="ADB 授权超时" key="adb_authorization_timeout"/>
+    <item id="3d243f" name="启用终端" key="enable_terminal"/>
+    <item id="3d2442" name="电源菜单中的错误报告" key="bugreport_in_power"/>
+    <item id="3d2445" name="启用详细供应商日志记录" key="enable_verbose_vendor_logging"/>
+    <item id="3d2448" name="自动系统服务器堆转储" key="automatic_system_server_heap_dumps"/>
+    <item id="3d244b" name="调试视图属性" key="debug_view_attributes"/>
+    <item id="3d244e" name="选择调试应用" key="debug_app"/>
+    <item id="3d2451" name="等待调试程序" key="wait_for_debugger"/>
+    <item id="3d2454" name="通过 USB 验证应用" key="verify_apps_over_usb"/>
+    <item id="3d2457" name="验证可调式应用的字节码" key="art_verifier_for_debuggable"/>
+    <item id="3d245a" name="日志记录器缓冲区大小" key="select_logd_size"/>
+    <item id="3d245d" name="在设备上永久存储日志记录器数据" key="select_logpersist"/>
+    <item id="3d2460" name="相机激光传感器" key="camera_laser_sensor_switch"/>
+    <item id="3d2463" name="功能标记" key="feature_flags_dashboard"/>
+    <item id="3d2466" name="启用 GPU 调试层" key="enable_gpu_debug_layers"/>
+    <item id="3d2469" name="实验功能：启用 ANGLE" key="enable_angle_as_system_driver"/>
+    <item id="3d246c" name="显卡驱动程序偏好设置" key="graphics_driver_dashboard"/>
+    <item id="3d246f" name="应用兼容性变更" key="platform_compat_dashboard"/>
+    <item id="3d2472" name="显示刷新率" key="show_refresh_rate"/>
+    <item id="3d2475" name="应用高刷新率" key="app_high_refresh_rate"/>
+    <item id="3d2478" name="高温插值" key="high_temperature_interpolation"/>
+    <item id="3d247b" name="叠加层设置" key="overlay_settings"/>
+    <item id="3d247e" name="允许在“设置”上重叠显示" key="pref_key_peak_refresh_rate"/>
+    <item id="3d2481" name="允许模拟调制解调器" key="allow_mock_modem"/>
+    <item id="3d2484" name="系统跟踪" key="system_tracing"/>
+    <item id="3d2487" name="Wi‑Fi 显示认证" key="wifi_display_certification"/>
+    <item id="3d248a" name="Wi‑Fi 详细日志记录" key="wifi_verbose_logging"/>
+    <item id="3d248d" name="Wi‑Fi 扫描限制" key="wifi_scan_throttling"/>
+    <item id="3d2490" name="Wi‑Fi 非持久性 MAC 随机化" key="wifi_non_persistent_mac_randomization"/>
+    <item id="3d2493" name="移动数据始终开启" key="mobile_data_always_on"/>
+    <item id="3d2496" name="网络共享硬件加速" key="tethering_hardware_offload"/>
+    <item id="3d2499" name="网络下载速度限制" key="ingress_rate_limit"/>
+    <item id="3d249c" name="默认 USB 配置" key="default_usb_configuration"/>
+    <item id="3d249f" name="选择 USB 配置" key="select_usb_configuration"/>
+    <item id="3d24a2" name="显示没有名称的蓝牙设备" key="bluetooth_show_devices_without_names"/>
+    <item id="3d24a5" name="停用蓝牙 A2DP 硬件加速" key="bluetooth_disable_a2dp_hw_offload"/>
+    <item id="3d24a8" name="停用蓝牙 LE 音频硬件分流" key="bluetooth_disable_le_audio_hw_offload"/>
+    <item id="3d24ab" name="蓝牙 AVRCP 版本" key="bluetooth_select_avrcp_version"/>
+    <item id="3d24ae" name="蓝牙 MAP 版本" key="bluetooth_select_map_version"/>
+    <item id="3d24b1" name="已连接蓝音频设备的数量上限" key="bluetooth_max_connected_audio_devices"/>
+    <item id="3d24b4" name="蓝牙高清音频设置" key="bluetooth_hd_audio_settings"/>
+    <item id="3d24b7" name="蓝牙音频每样本位数" key="bluetooth_bit_per_sample_settings"/>
+    <item id="3d24ba" name="蓝牙音频声道模式" key="bluetooth_channel_mode_settings"/>
+    <item id="3d24bd" name="蓝牙音频编解码器" key="bluetooth_select_a2dp_codec"/>
+    <item id="3d24c0" name="蓝牙音频编解码器" key="bluetooth_select_a2dp_codec_new"/>
+    <item id="3d24c3" name="蓝牙选音频 LDAC 编解码器：播放质量" key="bluetooth_a2dp_ldac_playback_quality"/>
+    <item id="3d24c6" name="蓝牙选音频 LHDC 编解码器：播放质量" key="bluetooth_select_a2dp_lhdc_playback_quality"/>
+    <item id="3d24c9" name="蓝牙采样率" key="bluetooth_sample_rate_settings"/>
+    <item id="3d24cc" name="NFC 详细供应商调试日志" key="nfc_verbose_vendor_log"/>
+    <item id="3d24cf" name="未经过滤的 NFC NCI 日志" key="nfc_snoop_log"/>
+    <item id="3d24d2" name="单脉冲 EM 模式" key="single_pulse_EM_mode_switch"/>
+    <item id="3d24d5" name="调整亮度范围" key="adjust_brightness_range_switch"/>
+    <item id="3d24d8" name="显示触摸操作" key="show_touches"/>
+    <item id="3d24db" name="指针位置" key="pointer_location"/>
+    <item id="3d24de" name="PWM 开关" key="pwm_switch"/>
+    <item id="3d24e1" name="显示面（surface）更新" key="show_screen_updates"/>
+    <item id="3d24e4" name="显示布局边界" key="debug_layout"/>
+    <item id="3d24e7" name="强制使用从右到左的布局方向" key="force_rtl_layout_all_locales"/>
+    <item id="3d24ea" name="窗口动画缩放" key="window_animation_scale"/>
+    <item id="3d24ed" name="过渡动画缩放" key="transition_animation_scale"/>
+    <item id="3d24f0" name="动画程序时长缩放" key="animator_duration_scale"/>
+    <item id="3d24f3" name="模拟辅助显示设备" key="overlay_display_devices"/>
+    <item id="3d24f6" name="最小宽度" key="density"/>
+    <item id="3d24f9" name="刘海屏" key="display_cutout_emulation"/>
+    <item id="3d24fc" name="透明导航栏" key="transparent_navigation_bar"/>
+    <item id="3d24ff" name="显示视图更新" key="show_hw_screen_updates"/>
+    <item id="3d2502" name="显示硬件层更新" key="show_hw_layers_updates"/>
+    <item id="3d2505" name="调试 GPU 过度绘制" key="debug_hw_overdraw"/>
+    <item id="3d2508" name="调试非矩形裁剪操作" key="show_non_rect_clip"/>
+    <item id="3d250b" name="覆盖强制启用SmartDark功能的设置" key="hwui_force_dark"/>
+    <item id="3d250e" name="允许窗口级模糊处理" key="enable_blurs_on_windows"/>
+    <item id="3d2511" name="强制启用 4x MSAA" key="force_msaa"/>
+    <item id="3d2514" name="停用 HW 叠加层" key="disable_overlays"/>
+    <item id="3d2517" name="模拟颜色空间" key="simulate_color_space"/>
+    <item id="3d251a" name="关闭 USB 音频转接" key="usb_audio"/>
+    <item id="3d251d" name="媒体转码设置" key="transcode_settings"/>
+    <item id="3d2520" name="媒体 DRM 设置" key="media_drm_settings"/>
+    <item id="3d2523" name="DC 调光" key="key_dc_backlight_move_to_develop"/>
+    <item id="3d2526" name="严格模式" key="strict_mode"/>
+    <item id="3d2529" name="GPU 呈现模式分析" key="track_frame_time"/>
+    <item id="3d252c" name="不保留 activity" key="immediately_destroy_activities"/>
+    <item id="3d252f" name="后台进程限制" key="app_process_limit"/>
+    <item id="3d2532" name="后台检查" key="background_check"/>
+    <item id="3d2535" name="一律显示崩溃对话框" key="show_first_crash_dialog"/>
+    <item id="3d2538" name="显示后台 ANR" key="show_all_anrs"/>
+    <item id="3d253b" name="暂停执行已缓存的应用" key="cached_apps_freezer"/>
+    <item id="3d253e" name="显示通知渠道警告" key="show_notification_channel_warnings"/>
+    <item id="3d2541" name="停用屏幕共享防护" key="disable_screen_share_protections_for_apps_and_notifications"/>
+    <item id="3d2544" name="重置通知的重要性级别" key="asst_importance_reset"/>
+    <item id="3d2547" name="未启用的应用" key="inactive_apps"/>
+    <item id="3d254a" name="强制允许将应用写入外部存储设备" key="force_allow_on_external"/>
+    <item id="3d254d" name="强制将 activity 设为可调整大小" key="force_resizable_activities"/>
+    <item id="3d2550" name="启用可自由调整的窗口" key="enable_freeform_support"/>
+    <item id="3d2553" name="强制使用桌面模式" key="force_desktop_mode_on_external_displays"/>
+    <item id="3d2556" name="允许以多窗口模式显示不可调整大小的应用" key="enable_non_resizable_multi_window"/>
+    <item id="3d2559" name="重置 ShortcutManager 调用频率限制" key="reset_shortcut_manager_throttling"/>
+    <item id="3d255c" name="停止限制子进程" key="disable_phantom_process_monitor"/>
+    <item id="3d255f" name="禁用系统优化" key="safecenter_system_optimization"/>
+    <item id="3d2562" name="日志记录级别" key="autofill_logging_level"/>
+    <item id="3d2565" name="每次会话的请求数上限" key="autofill_max_partitions"/>
+    <item id="3d2568" name="可见数据集最大数量" key="autofill_visible_datasets"/>
+    <item id="3d256b" name="重置为默认值" key="autofill_reset_developer_options"/>
+    <item id="3d256e" name="共享数据" key="shared_data"/>
+    <item id="3d2571" name="选择模拟位置信息应用" key="mock_location_app"/>
+    <item id="3d2574" name="强制启用完整 GNSS 测量数据" key="enable_gnss_raw_meas_full_tracking"/>
+    <item id="3d2577" name="状态栏位置指示器" key="location_indicator_settings"/>
+    <item id="3d257a" name="触控笔手写功能" key="stylus_handwriting"/>
+    <item id="3d2a" name="推荐服务/增强服务" key="strengthen_service"/>
+    <item id="3d2d" name="Google设置" key="google_settings"/>
+    <item id="3d30" name="Google设置" key="oplus_google_settings"/>
+    <item id="3d3000" name="Google移动服务" key="oplus_google_mobile_services"/>
+    <item id="3d3001" name="Google" key="oplus_key_google_settings"/>
+    <item id="4000" name="系统更新" key="key_ota_update"/>
+    <item id="400000" name="自动下载" key="auto_download_type"/>
+    <item id="400003" name="夜间自动更新" key="night_auto_update"/>
+    <item id="4003" name="设备名称" key="device_name"/>
+    <item id="4006" name="存储空间" key="device_storage"/>
+    <item id="400600" name="存储空间使用情况" key="pref_usage"/>
+    <item id="400603" name="应用" key="pref_apps"/>
+    <item id="400606" name="图片" key="pref_photos"/>
+    <item id="400609" name="视频" key="pref_videos"/>
+    <item id="40060c" name="音频" key="pref_audios"/>
+    <item id="40060f" name="文档" key="pref_documents"/>
+    <item id="400612" name="安装包" key="pref_apks"/>
+    <item id="400615" name="压缩包" key="pref_archive"/>
+    <item id="400618" name="最近删除" key="pref_recently_deleted"/>
+    <item id="40061b" name="其他文件" key="pref_other_files"/>
+    <item id="40061e" name="其他用户" key="pref_other_users"/>
+    <item id="400621" name="系统" key="pref_system"/>
+    <item id="400624" name="其他系统" key="pref_other_system"/>
+    <item id="400627" name="清理" key="device_storage_clear"/>
+    <item id="4009" name="处理器" key="cpu_info"/>
+    <item id="400c" name="电池" key="battery_and_charge_info"/>
+    <item id="400f" name="运行内存" key="ram_info"/>
+    <item id="400f00" name="内存拓展" key="ram_expand_switch"/>
+    <item id="400f03" name="内存拓展大小" key="ram_expand_size"/>
+    <item id="4012" name="相机信息" key="camera_info"/>
+
+    <item id="4018" name="处理器详情" key="processor_detail"/>
+    <item id="401b" name="性能平台" key="tidal_architecture"/>
+    <item id="401e" name="游戏架构" key="game_architecture"/>
+    <item id="4021" name="安全芯片" key="security_chip_info"/>
+    <item id="4027" name="屏幕物理尺寸" key="screen_physics_size"/>
+
+    <item id="402d" name="版本信息" key="version_info"/>
+    <item id="402d00" name="软件版本" key="software_version"/>
+    <item id="402d03" name="版本号" key="build_number"/>
+    <item id="402d06" name="自定义构建号" key="build_number_customize"/>
+    <item id="402d09" name="COTA自定义版本" key="cota_custom_version"/>
+    <item id="402d0c" name="基带版本" key="baseband_version"/>
+    <item id="402d0f" name="内核版本" key="kernel_version"/>
+    <item id="402d12" name="SOTA版本" key="sota_version"/>
+    <item id="402d15" name="OS版本" key="oplus_os_version"/>
+    <item id="402d18" name="硬件版本" key="hardware_version"/>
+    <item id="402d1b" name="O Guard信息" key="o_guard_info"/>
+    <item id="402d1e" name="Android 版本" key="android_firmware_version"/>
+    <item id="402d21" name="Android 安全更新" key="security_patch"/>
+    <item id="4030" name="法律信息" key="legal_container"/>
+    <item id="403000" name="最终用户许可协议" key="userProtocol"/>
+    <item id="403003" name="企业定制版手机用户声明" key="enterprise_edit_state"/>
+    <item id="403006" name="个人信息保护政策" key="userSecret"/>
+    <item id="403009" name="版权" key="copyright"/>
+    <item id="40300c" name="开放源代码许可" key="license"/>
+    <item id="40300f" name="Google 法律信息" key="terms"/>
+    <item id="403012" name="Google Play 系统更新许可" key="module_license"/>
+    <item id="4033" name="认证信息" key="authentication_info"/>
+    <item id="4036" name="状态信息" key="status_info"/>
+    <item id="403600" name="SIM卡状态" key="sim_status"/>
+    <item id="403603" name="电池状态" key="battery_status"/>
+    <item id="403606" name="电池电量" key="battery_level"/>
+    <item id="403609" name="品牌" key="brand_value"/>
+    <item id="40360c" name="运营商配置版本" key="carrier_config_value"/>
+    <item id="40360f" name="IMEI" key="imei_info"/>
+    <item id="403612" name="序列号" key="serial_number"/>
+    <item id="403615" name="MEID" key="meid_info"/>
+    <item id="403618" name="IMEI SV" key="imei_sv"/>
+    <item id="40361b" name="eSIM ID" key="esim_id_value"/>
+    <item id="40361e" name="IP地址" key="wifi_ip_address"/>
+    <item id="403621" name="WLAN MAC地址" key="wifi_mac_address"/>
+    <item id="403624" name="设备 WLAN MAC 地址" key="wifi_mac_device_address"/>
+    <item id="403627" name="蓝牙地址" key="bt_address"/>
+    <item id="40362a" name="开机累计时长" key="up_time"/>
+    <item id="40362d" name="WiMAX MAC地址" key="wimax_mac_address"/>
+    <item id="403630" name="FCC设备ID" key="fcc_equipment_id"/>
+    <item id="4039" name="使用说明" key="key_operation_manual"/>
+    <item id="403c" name="体验改进计划" key="experience_improvement_plan"/>
+    <item id="403c00" name="加入用户体验计划" key="user_experience"/>
+    <item id="403c03" name="系统稳定改进方案" key="system_stable_plan"/>
+    <item id="403f" name="共创者星球" key="contributor_info"/>
+    <item id="4042" name="论坛贡献者" key="forum_contributors_info"/>
+    <item id="4045" name="安全与监管信息" key="safety_info"/>
+    <item id="4048" name="使用说明" key="device_feedback"/>
+    <item id="404b" name="网络接入许可" key="network_access_license"/>
+    <item id="404e" name="E标签" key="e_label"/>
+    <item id="4051" name="监管信息" key="regulatory_info_above_oplusos_six"/>
+    <item id="4054" name="软件版本详情" key="key_sw_version"/>
+    <item id="4057" name="硬件版本" key="key_hw_version"/>
+    <item id="405a" name="网络解锁" key="key_network_unlock"/>
+    <item id="4300" name="多用户" key="user_settings_title"/>
+    <item id="430000" name="多用户开关" key="switch_multi_user"/>
+    <item id="430004" name="机主" key="user_me"/>
+    <item id="430005" name="访客" key="user_guest"/>
+    <item id="430006" name="自定义用户" key="user_custom"/>
+    <item id="430007" name="用户个数" key="multi_user_count"/>
+    <item id="430008" name="添加用户" key="user_add"/>
+    <item id="4303" name="OPPO账号" key="oplus_account"/>
+    <item id="4306" name="自动同步应用数据" key="auto_sync_account_data"/>
+    <item id="4309" name="自动同步工作账号数据" key="auto_sync_work_account_data"/>
+    <item id="430c" name="自动同步个人账号数据" key="auto_sync_personal_account_data"/>
+    <item id="430d" name="添加账号" key="add_account"/>
+    <item id="430f" name="锁屏时添加用户" key="add_users_when_locked"/>
+    <item id="2b00" name="锁屏密码" key="screen_lock_password_settings"/>
+    <item id="2b0000" name="数字密码" key="change_numeric_pwd"/>
+    <item id="2b0001" name="混合密码" key="change_complex_pwd"/>
+    <item id="2b0002" name="图案密码" key="change_pattern_pwd"/>
+    <item id="2b0003" name="解锁时显示输入的图案轨迹" key="show_pattern_switch"/>
+    <item id="2b0004" name="快速解锁" key="quick_unlock"/>
+    <item id="2b0005" name="关闭密码" key="turn_off_guard_key"/>
+    <item id="2b0006" name="删除旧密码" key="delete_old_password_key"/>
+    <item id="2b0007" name="更改锁屏密码" key="change_lock_password_category"/>
+    <item id="2b0008" name="临时重置密码" key="delete_old_password_category_key"/>
+    <item id="2b01" name="面部" key="guide_face_settings"/>
+    <item id="2b0100" name="面部数据删除" key="key_face_delete"/>
+    <item id="2b0101" name="解锁" key="face_unlock"/>
+    <item id="2b0102" name="应用锁" key="face_encrypt_application"/>
+    <item id="2b0103" name="应用隐藏" key="face_app_hidden"/>
+    <item id="2b0104" name="数据保护" key="face_encrypt_file_switch"/>
+    <item id="2b0105" name="面部数据用于" key="multiple_face_usage_category"/>
+    <item id="2b0106" name="解锁" key="multiple_face_unlock"/>
+    <item id="2b0107" name="应用锁" key="multiple_face_encrypt_application"/>
+    <item id="2b0108" name="应用隐藏" key="multiple_face_app_hidden"/>
+    <item id="2b0109" name="数据保护" key="multiple_face_encrypt_file_switch"/>
+    <item id="2b010a" name="面部数据" key="alternate_face_category"/>
+    <item id="2b010b" name="人脸解锁设置" key="face_unlock_settings_category"/>
+    <item id="2b010c" name="解锁后进入桌面" key="face_unlock_enter_desktop"/>
+    <item id="2b010d" name="暗光环境补光" key="face_screen_light"/>
+    <item id="2b010e" name="闭眼时不识别" key="dont_recognize_while_eyes_closed"/>
+    <item id="2b010f" name="面部使用说明" key="face_usage_statement"/>
+    <item id="2b02" name="指纹" key="guide_fingerprint_settings"/>
+    <item id="2b0200" name="指纹数据用于" key="fingerprint_usage_category"/>
+    <item id="2b0201" name="解锁" key="fingerprint_unlock"/>
+    <item id="2b0202" name="应用锁" key="fingerprint_encrypt_application"/>
+    <item id="2b0203" name="应用隐藏" key="fingerprint_app_hidden"/>
+    <item id="2b0204" name="数据保护" key="fingerprint_encrypt_file_switch"/>
+    <item id="2b0205" name="安装与短信扣费验证" key="fingerprint_security_center_switch"/>
+    <item id="2b0206" name="隐藏应用快捷指纹" key="hide_app_shortcut"/>
+    <item id="2b0208" name="光学指纹" key="optical_fingerprint_category"/>
+    <item id="2b0209" name="指纹速启" key="quick_launch_key"/>
+    <item id="2b020a" name="指纹样式" key="anim_styles"/>
+    <item id="2b020b" name="息屏显示指纹" key="show_fingerprint_when_screen_off"/>
+    <item id="2b020c" name="极速解锁" key="continue_using_fp_while_screen_off"/>
+    <item id="2b020e" name="解锁后进入桌面" key="fingerprint_unlock_enter_desktop"/>
+    <item id="2b020f" name="息屏解锁" key="way_to_unlock_when_screen_off"/>
+    <item id="2b0210" name="添加指纹" key="key_fingerprint_add"/>
+    <item id="2b0211" name="手指" key="key_fingerprint_data"/>
+    <item id="2b03" name="掌纹" key="guide_palm_settings"/>
+    <item id="2b04" name="隐私密码" key="guide_privacy_password_settings"/>
+    <item id="2b0400" name="更改密码" key="privacy_password_modify"/>
+    <item id="2b0401" name="隐私密码设置" key="privacy_password_settings"/>
+    <item id="2b0402" name="隐私密码重置方式" key="privacy_password_forget"/>
+    <item id="2b0403" name="关联账号" key="privacy_account_modify"/>
+    <item id="2b0404" name="安全邮箱" key="privacy_email_modify"/>
+    <item id="2b0405" name="密保问题" key="privacy_answer_modify"/>
+    <item id="2b0406" name="辅助解锁" key="privacy_biometric_unlock"/>
+    <item id="2b0407" name="指纹解锁" key="privacy_finger"/>
+    <item id="2b0408" name="面部解锁" key="privacy_face"/>
+    <item id="2b0409" name="最近删除验证" key="recently_deleted_verify"/>
+    <item id="2b040a" name="相册" key="verify_for_photos"/>
+    <item id="2b040b" name="便签" key="verify_for_notes"/>
+    <item id="2b040c" name="文件管理" key="verify_for_files_manager"/>
+    <item id="2b040d" name="关闭密码" key="privacy_password"/>
+    <item id="2b05" name="常用信息与密码" key="key_codebook"/>
+    <item id="2b06" name="密码、秘钥和数据服务" key="key_password_manager"/>
+    <item id="2b07" name="智能解锁" key="smart_lock"/>
+    <item id="2b08" name="手机管家" key="key_phonemanager_mainpage"/>
+    <item id="2b09" name="安全守护" key="security_guard_key"/>
+    <item id="2b0a" name="系统安全" key="system_security"/>
+    <item id="2b0a00" name="查找" key="key_find_my_phone"/>
+    <item id="2b0a01" name="SIM 卡锁定" key="sim_lock_settings"/>
+    <item id="2b0a02" name="支付保护" key="key_payment_protection"/>
+    <item id="2b0a0c" name="伪基站拦截" key="key_pseudo_base_station"/>
+    <item id="2b0a0f" name="关机验证密码" key="key_verification_password_when_shutdown"/>
+    <item id="2b0a12" name="配置文件统一" key="unification"/>
+    <item id="2b0a15" name="配置文件解锁设置" key="unlock_set_or_change_profile"/>
+    <item id="2b0a16" name="屏幕锁定" key="unlock_set_or_change"/>
+    <item id="2b0a18" name="显示图案" key="visiblepattern_profile"/>
+    <item id="2b0a1b" name="指纹设置(配置文件)" key="fingerprint_settings_profile"/>
+    <item id="2b0a1e" name="人脸设置(配置文件)" key="face_settings_profile"/>
+    <item id="2b0a21" name="生物识别设置(配置文件)" key="biometric_settings_profile"/>
+    <item id="2b0a24" name="安装未知应用" key="install_applications_unknown_source"/>
+    <item id="2b0a27" name="安全应用推荐" key="recommend_safety_applications"/>
+    <item id="2b0a2a" name="设备管理器" key="manage_device_admin"/>
+    <item id="2b0a2d" name="受管理设备的信息" key="enterprise_privacy"/>
+    <item id="2b0a30" name="凭据存储" key="encryption_and_credential"/>
+    <item id="2b0a33" name="信任的代理" key="manage_trust_agents"/>
+    <item id="2b0a36" name="固定应用" key="screen_pinning_settings"/>
+    <item id="2b0b" name="生物识别功能个人信息保护政策" key="biometric_notice_statement"/>
+    <item id="3100" name="更多安全和隐私" key="more_security_privacy_settings"/>
+    <item id="310000" name="使用无障碍功能" key="privacy_accessibility_usage"/>
+    <item id="3103" name="设备标识与广告" key="anonymous_devices_id"/>
+    <item id="310308" name="广告管理" key="ad_management"/>
+
+    <!-- 底部推荐 -->
+    <item id="2280" name="（你可能想找）壁纸" key="bottom_wallpaper"/>
+    <item id="2580" name="（你可能想找）全屏时通知轻反馈" key="bottom_notification_feedback_when_full_screen"/>
+    <item id="2583" name="（你可能想找）小布助手" key="bottom_little_bu"/>
+    <item id="2586" name="（你可能想找）电源键唤醒 Google 助理" key="bottom_google_assistant"/>
+    <item id="2589" name="（你可能想找）注视减弱来电铃声" key="bottom_gaze_weaken_ringtone"/>
+    <item id="3780" name="（你可能想找）悬浮窗" key="bottom_floating_window"/>
+    <item id="3783" name="（你可能想找）画中画" key="bottom_picture_in_picture_app_detail"/>
+    <item id="3786" name="（你可能想找）闹钟和提醒" key="bottom_alarms_and_reminders"/>
+    <item id="3789" name="（你可能想找）应用使用时间" key="bottom_application_usage_time"/>
+    <item id="378c" name="（你可能想找）应用锁" key="bottom_app_lock"/>
+    <item id="378f" name="（你可能想找）特殊应用权限" key="bottom_special_access"/>
+    <item id="3a80" name="（你可能想找）禅定空间" key="bottom_zen_space"/>
+    <item id="3a83" name="（你可能想找）儿童空间" key="bottom_child_space"/>
+    <item id="3a86" name="（你可能想找）随身工作台" key="bottom_owork"/>
+    <item id="3d81" name="（你可能想找）电源键" key="bottom_power_button"/>
+    <item id="3d83" name="（你可能想找）定时开关机" key="bottom_timepower"/>
+    <item id="3d86" name="（你可能想找）手势体感" key="bottom_gesture"/>
+    <item id="3d89" name="（你可能想找）无障碍" key="bottom_accessibility"/>
+    <item id="3d8c" name="（你可能想找）悬浮球" key="bottom_floating_ball"/>
+    <item id="3d8f" name="（你可能想找）智慧视窗" key="bottom_leather_case"/>
+    <item id="3d80" name="（你可能想找）外屏语音识别语言" key="bottom_system_language"/>
+    <item id="4380" name="（你可能想找）系统分身" key="bottom_multi_system"/>
+    <item id="2b0180" name="（你可能想找）关机验证密码" key="bottom_shutdown_password"/>
+    <item id="2b0183" name="（你可能想找）锁屏时抬起亮屏" key="bottom_screen_light_up"/>
+    <item id="2b0186" name="（你可能想找）双击亮屏与息屏" key="bottom_double_click_light"/>
+    <item id="2b89" name="（你可能想找）登录信息自动填充服务" key="bottom_login_autofill_service"/>
+    <item id="2b8c" name="（你可能想找）安全芯片" key="bottom_security_chip"/>
+    <item id="2e80" name="（你可能想找）应用锁" key="bottom_apps_lock"/>
+    <item id="2e83" name="（你可能想找）应用隐藏" key="bottom_apps_hide"/>
+    <item id="2e86" name="（你可能想找）私密保险箱" key="bottom_privacy_file_safe"/>
+    <item id="1c80" name="（你可能想找）应用分屏" key="bottom_resizeable_screen"/>
+    <item id="1c83" name="（你可能想找）自由浮窗" key="bottom_apps_hiden"/>
+    <item id="1c86" name="（你可能想找）驾驶模式" key="bottom_driving_mode"/>
+    <item id="1f80" name="（你可能想找）息屏" key="bottom_breath_screen"/>
+    <item id="1f83" name="（你可能想找）外屏自动旋转" key="bottom_external_auto_rotate"/>
+    <item id="1f86" name="（你可能想找）智能建议" key="bottom_smart_suggestion"/>
+    <item id="1f89" name="（你可能想找）流体云" key="bottom_fluid_cloud"/>
+    <item id="1f8c" name="（你可能想找）时钟样式" key="bottom_clock_style"/>
+
+    <!-- 动态插入 -->
+    <item id="2570" name="人声突显" key="OPLUS_INTENT_ACTION_VOICE_NC_PAGE_DETAIL_HINT"/>
+    <item id="3a3c03" name="双击电源键" key="com.oplus.doublewake.settings"/>
+    <item id="4070" name="官方保修" key="dashboard_tile_pref_com.nearme.basewallet.SysSettingWarrantyActivity"/>
+    <item id="3a70" name="自由浮窗" key="com.oplus.zoomwindow.ZOOM_SETTING_ACTIVITY"/>
+    <item id="3a71" name="高能户外模式" key="RiderMode"/>
+    <item id="3a72" name="驾驶模式" key="DriveMode"/>
+    <item id="3a73" name="指纹速启" key="dashboard_tile_pref_com.oplus.systemui.biometrics.finger.udfps.fpquicklaunch.setting.activity.FpQLSettingsActivity"/>
+    <item id="3a74" name="流体云" key="dashboard_tile_pref_com.oplus.notificationmanager.fluidseedingsettings.activity.FluidSeedingSettingMainActivity"/>
+    <item id="3a75" name="识屏服务" key="dashboard_tile_pref_com.coloros.direct.setting.ColorDirectSettingActivity"/>
+    <item id="3a76" name="禅定空间" key="com.oneplus.brickmode.MainControlActivity"/>
+    <item id="3d2401" name="5G 网络模式选择" key="fiveg_display_key"/>
+    <item id="3d2402" name="运营商视频彩铃" key="key_crs_crbt_switch"/>
+    <item id="3d2a00" name="页面自动更新" key="key_enhanced_service"/>
+    <item id="3d2a01" name="互联安全服务" key="ndsf_strengthen_service_dsf"/>
+    <item id="3d2a02" name="权限建议" key="key_recommend_service"/>
+    <item id="3d2a03" name="智能推荐服务" key="key_com_opos_ads_user_permission"/>
+    <item id="3d2a04" name="游戏助手" key="key_com_oplus_games_boot_setting"/>
+    <item id="3d2a05" name="设备互联" key="key_opsynergy_service"/>
+    <item id="3d2a06" name="设置快连" key="key_system_strengthen_service_accessory_framework"/>
+    <item id="3d2a07" name="手机管家服务" key="key_phonemanager_service"/>
+    <item id="3d2a08" name="帮助与反馈" key="key_com_oplus_operation_manual_strengthen_service"/>
+    <item id="3d2a09" name="天气服务" key="key_com_oplus_weather_service"/>
+    <item id="3d2a0a" name="无线耳机" key="key_melody_strengthen_service"/>
+    <item id="3d2a0b" name="小布识屏" key="strengthen_service_key_direct"/>
+    <item id="3d2a0c" name="乐划锁屏" key="key_com_heytap_pictorial"/>
+    <item id="3d2a0d" name="钱包" key="com.finshell.wallet"/>
+    <item id="3d2a0e" name="安全支付" key="pay_enhance_service"/>
+    <item id="3d2a0f" name="信息" key="key_com_android_mms_strengthen_service"/>
+    <item id="3d2a10" name="开机精选应用" key="key_heytap_market_strengthen_service"/>
+    <item id="3d2a11" name="应用增强服务" key="key_com_oplus_cosa"/>
+    <item id="3d2a12" name="流体云增强服务" key="domestic_seeding_keyhint"/>
+    <item id="3d2a13" name="场景感知网络增强服务" key="key_subsys_permission_statement"/>
+    <item id="3d2a14" name="智能识别陌生号码" key="key_com_android_contacts_strengthen_service"/>
+    <item id="3d2a15" name="智能网络信号服务" key="key_cybersense_service"/>
+    <item id="3d2a16" name="AI 服务引擎" key="key_aiunit_service"/>
+    <item id="3d2a17" name="CrashBox" key="key_com_oplus_crashbox"/>
+    <item id="3d2a18" name="意图执行框架" key="key_system_matrix_s_service"/>
+    <item id="3d2a19" name="OpenCapabilityService" key="key_ocs_permission"/>
+    <item id="3d2a1a" name="智能应用检测" key="key_thirdkit_permission"/>
+    <item id="3d2a1b" name="智能决策服务" key="key_metis"/>
+    <item id="3d2a1c" name="智慧能力增强服务" key="deep_thinker_key"/>
+    <item id="3d2a1d" name="智慧数据增强服务" key="setting_enhance_switch_key_sceneservice"/>
+    <item id="3d2a1e" name="跨设备文件管理" key="key_system_strengthen_dfs_service"/>
+    <item id="3d2a1f" name="截屏体验改进服务" key="key_com_oplus_screenshot"/>
+    <item id="3d2a21" name="智慧能力增强服务" key="deep_thinker_key_export"/>
+    <item id="3d2a22" name="系统应用更新" key="sau_app_auto_update_enhanced_service"/>
+    <item id="3d2a23" name="外设融合框架" key="key_system_strengthen_service_vdc"/>
+    <item id="3d2a24" name="AI 服务引擎" key="ai_service_platform"/>
+    <item id="3d2a25" name="快应用服务框架增强服务" key="instant_enhanced_service_id"/>
+
+    <!-- 跳转外部 -->
+    <item id="80" name="会员签到" key="member_sign"/>
+    <item id="83" name="用户中心" key="usercenter_preference"/>
+    <item id="86" name="用户中心安全引导" key="usercenter_guide"/>
+    <item id="89" name="应用升级" key="top_level_app_updater"/>
+    <item id="8c" name="WLAN" key="wifi_settings"/>
+    <item id="8f" name="蓝牙" key="bluetooth_settings"/>
+    <item id="92" name="移动网络" key="network_settings"/>
+    <item id="95" name="卫星网络" key="satellite_network"/>
+    <item id="98" name="设备互联" key="more_about_network"/>
+    <item id="9b" name="桌面、锁屏与个性化" key="personalized_customization_entrance"/>
+    <item id="9e" name="桌面与锁屏" key="wallpaper"/>
+    <item id="a1" name="通知与状态栏" key="notification_and_statusbar"/>
+    <item id="a180" name="（你可能想找）免打扰" key="bottom_zen_mode"/>
+    <item id="a183" name="（你可能想找）通知铃声" key="bottom_notification_tone"/>
+    <item id="a4" name="SOS 紧急联络" key="key_sos"/>
+    <item id="a7" name="快捷卡包/门禁卡" key="snap_card_pack"/>
+    <item id="aa" name="数字健康与家庭守护" key="digital_health_and_family_defend"/>
+    <item id="aa01" name="未成年人模式" key="minors_mode_enabled"/>
+    <item id="ad" name="数字健康与家长控制" key="digital_wellbeing_and_parent_controls"/>
+    <item id="b0" name="电池" key="battery_settings"/>
+    <item id="b3" name="快捷键" key="magic_cube_key"/>
+    <item id="b6" name="散热风扇" key="msic_fan"/>
+    <item id="b9" name="OPPO AI" key="personal_assist"/>
+    <item id="bc" name="钱包与支付" key="wallet_and_payment"/>
+    <item id="bf" name="云服务" key="oplus_cloud_service"/>
+    <item id="c2" name="Google" key="google_settings_exp"/>
+
+</settings_id_mapping>

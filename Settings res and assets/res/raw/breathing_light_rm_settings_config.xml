@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<breathingsettingsconfig>
+	<breathinglight_settings_config_version value="2025-06-21"/>
+	<support_mode value="customize_breath_light_incoming_call"/><!--来电-->
+	<support_mode value="customize_breath_light_mms"/><!--通知-->
+	<support_mode value="customize_breath_light_alarm"/><!--闹钟-->
+	<support_mode value="customize_breath_light_music_reminder"/><!--音乐-->
+	<support_mode value="customize_breath_light_power_on_off"/><!--电量-->
+	<support_mode value="customize_breath_light_charging_reminder"/><!--充电-->
+	<support_mode value="customize_breath_light_gt"/><!--GT-->
+	<support_mode value="customize_breath_light_image"/><!--拍照倒计时-->
+	<support_mode value="customize_breath_light_gemini"/><!--Gemini-->
+	<support_mode value="customize_breath_light_xiao_bu"/><!--小布-->
+	<support_mode value="customize_breath_light_smart_bullet"/><!--智慧弹码-->
+	<support_mode value="customize_breath_light_always_on"/><!--常亮-->
+	<support_mode value="breathing_light_brightness"/><!--自定义亮度-->
+
+	<breathing_light_bg name=""/>
+	<!--各模块ID-->
+	<call_id id=""/>
+	<notification_id id=""/>
+	<alarm_id id=""/>
+	<music_id id=""/>
+	<image_id id=""/>
+	<gt_id id=""/>
+	<always_on_id id=""/>
+	<!--没有颜色选择：0；仅单色：1，仅多色：2，单色多色：3-->
+	<support_color value="3"/>
+	<!--总开关-->
+	<initvalue name="customize_breath_light_master_switch" value="1"/>
+	<!--默认时间-->
+	<initvalue name="customize_breath_light_time" value="07002330"/>
+	<!--自定义亮度-->
+	<initvalue name="customize_breath_light_brightness" value="100"/>
+	<!--来电初始化值-->
+	<initvalue name="customize_breath_light_incoming_call" value="1"/>
+	<initvalue name="breathing_light_action_call" value="#22000000"/>
+	<initvalue name="breathing_light_color_call" value="#FF8166"/>
+	<initvalue name="breathing_light_color_mode_call" value="301"/>
+
+	<!--通知初始化值-->
+	<initvalue name="customize_breath_light_mms" value="0"/>
+	<initvalue name="breathing_light_action_notification" value="#22000000"/>
+	<initvalue name="breathing_light_color_notification" value="#001CFF"/>
+	<initvalue name="breathing_light_notification_duration_rm" value="0"/>
+	<initvalue name="breathing_light_color_mode_notification" value="301"/>
+	<!--闹钟初始化值-->
+	<initvalue name="customize_breath_light_alarm" value="1"/>
+	<initvalue name="breathing_light_color_alarm" value="#FF8166"/>
+	<initvalue name="breathing_light_color_mode_alarm" value="301"/>
+	<!--音乐初始化值-->
+	<initvalue name="customize_breath_light_music_reminder" value="0"/>
+	<initvalue name="breathing_light_color_music" value="#001CFE"/>
+	<initvalue name="breathing_light_flicker_color_music" value="#001CFE"/>
+	<initvalue name="breathing_light_speed_music" value="2"/>
+	<initvalue name="breathing_light_color_mode_music" value="302"/>
+	<initvalue name="breathing_light_light_mode_music" value="101"/>
+	<initvalue name="breathing_light_speed_mode_music" value="A2"/>
+	<!--充电初始化值-->
+	<initvalue name="customize_breath_light_charging_reminder" value="1"/>
+	<!--低电量初始化值-->
+	<initvalue name="customize_breath_light_low_power_reminder" value="0"/>
+	<!--影像初始化值-->
+	<initvalue name="customize_breath_light_image" value="1"/>
+	<initvalue name="breathing_light_color_image" value="#FF1C00"/>
+	<initvalue name="breathing_light_color_mode_image" value="301"/>
+	<!--GT初始化值-->
+	<initvalue name="customize_breath_light_gt" value="1"/>
+	<!--initvalue name="breathing_light_color_gt" value="#FFFFFF"/-->
+	<!--GEMINI-->
+	<initvalue name="customize_breath_light_gemini" value="1"/>
+	<!--摇一摇打开相机-->
+	<initvalue name="customize_breath_light_shake" value="0"/>
+	<!--小布助手-->
+	<initvalue name="customize_breath_light_xiao_bu" value="1"/>
+	<!--智慧弹码-->
+	<initvalue name="customize_breath_light_smart_bullet" value="0"/>
+	<!--常亮初始化值-->
+	<initvalue name="customize_breath_light_always_on" value="0"/>
+	<initvalue name="customize_breath_light_always_on_color" value="#FF8166"/>
+	<initvalue name="breathing_light_mode_always_on" value="101"/>
+	<initvalue name="breathing_light_action_always_on" value="#22"/>
+	<initvalue name="breathing_light_color_mode_always_on" value="301"/>
+	<initvalue name="customize_breath_light_always_on_color_position" value="0"/>
+
+	<!--二级页面演示动画颜色,mode="101呼吸；102闪烁；110彩虹；107流光 流光count=4 为一圈"; -->
+	<animationconfig name="customize_breath_light_incoming_call" color="#FFFFFF" mode="101" speed="2" count="100"/>
+	<animationconfig name="customize_breath_light_alarm" color="#FFFFFF" mode="101" speed="2" count="100"/>
+	<animationconfig name="customize_breath_light_music_reminder" color="#FFFFFF" mode="101" speed="2" count="100"/>
+	<animationconfig name="breathing_master" color="#FFFFFF" mode="101" speed="2" count="100"/>
+	<animationconfig name="customize_breath_light_mms" color="#0066FF" mode="101" speed="2" count="100"/>
+	<animationconfig name="customize_breath_light_charging_reminder" color="#00BD13" mode="101" speed="2" count="100"/>
+	<animationconfig name="customize_breath_light_gemini" color="#0066FF,#A723FF,#EB3B2F,#FFB200,#00BD13" mode="101" speed="2" count="100"/>
+	<animationconfig name="customize_breath_light_xiao_bu" color="#0066FF,#A723FF,#EB3B2F,#FFB200,#00BD13" mode="101" speed="2" count="100"/>
+	<animationconfig name="customize_breath_light_smart_bullet" color="#0066FF" mode="107" speed="2" count="1"/>
+	<animationconfig name="customize_breath_light_gt" color="#FF7700" mode="102" speed="2" count="3"/>
+	<animationconfig name="customize_breath_light_shake" color="#3CFF60,#1FE8FF,#0066FF" mode="107" speed="3" count="4"/>
+
+	<!--多色-->
+	<multicolor color="#0066FF,#A723FF,#EB3B2F" value="#001CFE"/>
+	<multicolor color="#A723FF,#EB3B2F,#FF419D" value="#FF00FE"/>
+	<multicolor color="#5A47FF,#A723FF,#0066FF" value="#4E0EFE"/>
+	<multicolor color="#FF7700,#FFB200,#EB3B2F" value="#FF1D00"/>
+	<multicolor color="#FF419D,#1FE8FF,#0066FF" value="#FF000F"/>
+	<multicolor color="#3CFF60,#1FE8FF,#0066FF" value="#4EE800"/>
+	<!--单色-->
+	<monochrome color="#FFFFFF" bsp_color ="#FF8166"/>
+	<monochrome color="#0066FF" bsp_color ="#001CFF"/>
+	<monochrome color="#A723FF" bsp_color ="#FF00FF"/>
+	<monochrome color="#EB3B2F" bsp_color ="#FF0000"/>
+	<monochrome color="#FF7700" bsp_color ="#FF1C00"/>
+	<monochrome color="#FFB200" bsp_color ="#FF4100"/>
+	<monochrome color="#3CFF60" bsp_color ="#4EE700"/>
+	<monochrome color="#1FE8FF" bsp_color ="#27664E"/>
+	<monochrome color="#FF419D" bsp_color ="#FF000E"/>
+	<!--彩虹色-->
+	<rainbow color="#EB3B2F,#FF7700,#FFB200,#3CFF60,#1FE8FF,#A723FF,#FF419D"/>
+	<!--外销支持音乐的应用 value="true" 默认开启-->
+	<music_apps_support pkgName="com.heytap.music" value="true"/>
+	<music_apps_support pkgName="com.spotify.music" value="true"/>
+	<music_apps_support pkgName="com.apple.android.music" value="true"/>
+	<music_apps_support pkgName="com.soundcloud.android" value="true"/>
+	<music_apps_support pkgName="com.recorder.music.mp3.musicplayer" value="true"/>
+	<music_apps_support pkgName="deezer.android.app" value="true"/>
+	<music_apps_support pkgName="com.starmakerinteractive.starmaker" value="true"/>
+	<music_apps_support pkgName="ru.yandex.music" value="false"/>
+	<music_apps_support pkgName="com.uma.musicvk" value="false"/>
+	<music_apps_support pkgName="com.bsbportal.music" value="false"/>
+	<music_apps_support pkgName="com.gaana" value="false"/>
+	<music_apps_support pkgName="com.dywx.larkplayer" value="false"/>
+	<music_apps_support pkgName="com.market.heydemo" value="false"/>
+	<music_apps_support pkgName="ru.ok.android" value="false"/>
+	<music_apps_support pkgName="com.vanced.android.apps.youtube.music" value="false"/>
+	<music_apps_support pkgName="com.tencent.ibg.joox" value="false"/>
+	<music_apps_support pkgName="com.skysoft.kkbox.android" value="false"/>
+	<music_apps_support pkgName="com.google.android.apps.youtube.music" value="false"/>
+	<music_apps_support pkgName="com.amazon.mp3" value="false"/>
+	<music_apps_support pkgName="com.dywx.larkplayer" value="false"/>
+	<music_apps_support pkgName="com.shazam.android" value="false"/>
+	<music_apps_support pkgName="com.smule.singandroid" value="false"/>
+	<music_apps_support pkgName="com.andromo.dev445584.app545102" value="false"/>
+	<music_apps_support pkgName="com.anghami" value="false"/>
+	<music_apps_support pkgName="com.atpc" value="false"/>
+	<music_apps_support pkgName="com.jamendoandoutly.mainpakage" value="false"/>
+	<music_apps_support pkgName="com.bandlab.bandlab" value="false"/>
+	<music_apps_support pkgName="com.karaoke.offline.download.free.karaoke.music" value="false"/>
+	<music_apps_support pkgName="com.shaiban.audioplayer.mplayer" value="false"/>
+	<music_apps_support pkgName="com.scdgroup.app.audio_book_librivox" value="false"/>
+	<music_apps_support pkgName="com.ted.android" value="false"/>
+	<music_apps_support pkgName="video.player.videoplayer" value="false"/>
+	<music_apps_support pkgName="org.videolan.vlc" value="false"/>
+	<music_apps_support pkgName="com.mxtech.videoplayer.ad" value="false"/>
+	<music_apps_support pkgName="ru.mts.music.android" value="false"/>
+	<!--内销支持音乐的应用-->
+	<music_apps_support pkgName="com.heytap.music" value="true"/>
+	<music_apps_support pkgName="com.kugou.android" value="true"/>
+	<music_apps_support pkgName="com.tencent.qqmusic" value="true"/>
+	<music_apps_support pkgName="com.netease.cloudmusic" value="true"/>
+	<music_apps_support pkgName="cn.kuwo.player" value="false"/>
+	<music_apps_support pkgName="cmccwm.mobilemusic" value="false"/>
+	<music_apps_support pkgName="cn.missevan" value="false"/>
+	<music_apps_support pkgName="com.kugou.android.lite" value="false"/>
+	<music_apps_support pkgName="cn.wenyu.bodian" value="false"/>
+	<music_apps_support pkgName="com.luna.music" value="false"/>
+	<music_apps_support pkgName="com.duoduo.opera" value="false"/>
+	<music_apps_support pkgName="com.kugou.viper" value="false"/>
+	<music_apps_support pkgName="com.tencent.qqmusicpad" value="false"/>
+	<music_apps_support pkgName="com.ezen.ehshig" value="false"/>
+	<music_apps_support pkgName="com.aichang.yage" value="false"/>
+	<music_apps_support pkgName="com.blueocean.musicplayer" value="false"/>
+	<music_apps_support pkgName="com.tencent.blackkey" value="false"/>
+	<music_apps_support pkgName="com.e5837972.kgt" value="false"/>
+	<music_apps_support pkgName="com.android.mediacenter" value="false"/>
+	<music_apps_support pkgName="com.kugou.dj" value="false"/>
+	<music_apps_support pkgName="fm.xiami.main" value="false"/>
+	<music_apps_support pkgName="com.tencent.qqmusiclite" value="false"/>
+	<music_apps_support pkgName="com.blueocean.huoledj" value="false"/>
+	<music_apps_support pkgName="com.ting.mp3.android" value="false"/>
+	<music_apps_support pkgName="com.kk.xx.music" value="false"/>
+	<music_apps_support pkgName="ht.nct" value="false"/>
+	<music_apps_support pkgName="com.hiby.music" value="false"/>
+	<music_apps_support pkgName="com.ximalaya.ting.android" value="false"/>
+	<music_apps_support pkgName="com.kuaiyin.player" value="false"/>
+	<music_apps_support pkgName="com.changba" value="false"/>
+	<music_apps_support pkgName="fm.qingting.qtradio" value="false"/>
+	<music_apps_support pkgName="com.yibasan.lizhifm" value="false"/>
+	<music_apps_support pkgName="com.shinyv.cnr" value="false"/>
+	<music_apps_support pkgName="app.podcast.cosmos" value="false"/>
+	<music_apps_support pkgName="com.tencent.radio" value="false"/>
+	<music_apps_support pkgName="com.kuaiyuhudong.djshow" value="false"/>
+	<music_apps_support pkgName="com.yusi.chongchong" value="false"/>
+	<music_apps_support pkgName="com.tan8" value="false"/>
+	<music_apps_support pkgName="com.spotify.music" value="false"/>
+	<music_apps_support pkgName="com.soundcloud.android" value="false"/>
+	<music_apps_support pkgName="com.apple.android.music" value="false"/>
+	<music_apps_support pkgName="com.salt.music" value="false"/>
+	<music_apps_support pkgName="com.tencent.karaoke" value="false"/>
+	<music_apps_support pkgName="com.xs.fm" value="false"/>
+	<music_apps_support pkgName="com.shoujiduoduo.dj" value="false"/>
+	<music_apps_support pkgName="com.dingji.play" value="false"/>
+</breathingsettingsconfig>

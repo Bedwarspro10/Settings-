@@ -1,0 +1,10 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="134dp"
+    android:height="282dp"
+    android:viewportWidth="134"
+    android:viewportHeight="282">
+  <path
+      android:pathData="M0,0L0,200L200,200ZM0,0L200,200L200,0Z"
+      android:title="led_single"
+      android:fillColor="#FF000000"/>
+</vector>
